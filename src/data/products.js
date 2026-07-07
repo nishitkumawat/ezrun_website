@@ -97,115 +97,7 @@ export const products = [
       buttonText: "Contact for Bulk Orders",
     },
   },
-  {
-    id: "shutter",
-    isActive: true,
-    hero: {
-      badgeText: "Best in Class Security",
-      badgeIcon: ShieldCheck,
-      titlePrimary: "Advanced",
-      titleSecondary: "Shutter Controller",
-      descriptionDesktop:
-        "Secure, robust, and smart automation for your industrial and residential shutters. Experience the perfect blend of physical security and mobile convenience.",
-      descriptionMobile:
-        "Secure & smart mobile automation for your rolling shutters.",
-      priceAmount: "₹2,999",
-      priceSuffix: "+ Taxes",
-      priceNote: "* Complete set with access points included.",
-      priceBadge: "Standard Device",
-      image: "/assets/shutter.png",
-      whatsappMsg:
-        "I am interested in the Advanced Shutter Controller. Please provide more details.",
-      buttons: [
-        { type: "inquiry", text: "Send Inquiry" },
-        { type: "manual", text: "Manual", link: null },
-        { type: "app_demo", text: "Live App Demo", link: "/app-demo/shutter" },
-      ],
-    },
-    sections: [
-      {
-        type: "bullets_grid",
-        title: "Technical Specifications",
-        items: [
-          {
-            icon: Wifi,
-            title: "Connectivity",
-            bullets: [
-              "2.4GHz WiFi Support",
-              "Access Point: 'Shutter_AP'",
-              "Config IP: 192.168.4.1",
-              "16-character Unique Device ID",
-            ],
-          },
-          {
-            icon: Key,
-            title: "Keypad Controls",
-            bullets: [
-              "A: Open Shutter",
-              "B: Stop",
-              "C: Close Shutter",
-              "#: Start Password Entry",
-              "*: Confirm Entry",
-            ],
-          },
-          {
-            icon: RotateCcw,
-            title: "Maintenance",
-            bullets: [
-              "5s Hold 'D' for Factory Reset",
-              "Over-the-air updates support",
-              "Status LED Indicators",
-              "Industrial Grade Build",
-            ],
-          },
-        ],
-      },
-      {
-        type: "features_grid",
-        title: "Why Choose EzRun?",
-        items: [
-          {
-            icon: Smartphone,
-            title: "Dual Control",
-            desc: "Operate via Android app or physical keypad.",
-          },
-          {
-            icon: Wifi,
-            title: "WiFi Enabled",
-            desc: "Remote operation via 2.4GHz WiFi network.",
-          },
-          {
-            icon: Key,
-            title: "PIN Security",
-            desc: "Secure password protection for manual operation.",
-          },
-          {
-            icon: ShieldCheck,
-            title: "1-Year Warranty",
-            desc: "Industrial grade reliability with full support.",
-          },
-          {
-            icon: RotateCcw,
-            title: "Easy Reset",
-            desc: "Quick reconfiguration and device reset options.",
-          },
-        ],
-      },
-      {
-        type: "overview_split",
-        title: "Product Overview",
-        icon: Layout,
-        leftImage: "/assets/motor_box.png",
-        rightImage: "/assets/motor.jpeg",
-      },
-    ],
-    cta: {
-      title: "Secure your industrial premises today",
-      desc: "Join hundreds of industrial and residential users who trust EzRun for their rolling shutter security.",
-      buttonText: "Contact for Bulk Orders",
-    },
-  },
-  {
+    {
     id: "solar-wash-controller",
     isActive: true,
     hero: {
@@ -320,4 +212,113 @@ export const products = [
       buttonText: "Contact for Bulk Orders",
     },
   },
+  {
+    id: "shutter",
+    isActive: true,
+    hero: {
+      badgeText: "Best in Class Security",
+      badgeIcon: ShieldCheck,
+      titlePrimary: "Advanced",
+      titleSecondary: "Shutter Controller",
+      descriptionDesktop:
+        "Secure, robust, and smart automation for your industrial and residential shutters. Experience the perfect blend of physical security and mobile convenience.",
+      descriptionMobile:
+        "Secure & smart mobile automation for your rolling shutters.",
+      priceAmount: "₹2,999",
+      priceSuffix: "+ Taxes",
+      priceNote: "* Complete set with access points included.",
+      priceBadge: "Standard Device",
+      image: "/assets/shutter.png",
+      whatsappMsg:
+        "I am interested in the Advanced Shutter Controller. Please provide more details.",
+      buttons: [
+        { type: "inquiry", text: "Send Inquiry" },
+        { type: "manual", text: "Manual", link: null },
+        { type: "app_demo", text: "Live App Demo", link: "/app-demo/shutter" },
+      ],
+    },
+    sections: [
+      {
+        type: "bullets_grid",
+        title: "Technical Specifications",
+        items: [
+          {
+            icon: Wifi,
+            title: "Connectivity",
+            bullets: [
+              "2.4GHz WiFi Support",
+              "Access Point: 'Shutter_AP'",
+              "Config IP: 192.168.4.1",
+              "16-character Unique Device ID",
+            ],
+          },
+          {
+            icon: Key,
+            title: "Keypad Controls",
+            bullets: [
+              "A: Open Shutter",
+              "B: Stop",
+              "C: Close Shutter",
+              "#: Start Password Entry",
+              "*: Confirm Entry",
+            ],
+          },
+          {
+            icon: RotateCcw,
+            title: "Maintenance",
+            bullets: [
+              "5s Hold 'D' for Factory Reset",
+              "Over-the-air updates support",
+              "Status LED Indicators",
+              "Industrial Grade Build",
+            ],
+          },
+        ],
+      },
+      {
+        type: "features_grid",
+        title: "Why Choose EzRun?",
+        items: [
+          {
+            icon: Smartphone,
+            title: "Dual Control",
+            desc: "Operate via Android app or physical keypad.",
+          },
+          {
+            icon: Wifi,
+            title: "WiFi Enabled",
+            desc: "Remote operation via 2.4GHz WiFi network.",
+          },
+          {
+            icon: Key,
+            title: "PIN Security",
+            desc: "Secure password protection for manual operation.",
+          },
+          {
+            icon: ShieldCheck,
+            title: "1-Year Warranty",
+            desc: "Industrial grade reliability with full support.",
+          },
+          {
+            icon: RotateCcw,
+            title: "Easy Reset",
+            desc: "Quick reconfiguration and device reset options.",
+          },
+        ],
+      },
+      {
+        type: "overview_split",
+        title: "Product Overview",
+        icon: Layout,
+        leftImage: "/assets/motor_box.png",
+        rightImage: "/assets/motor.jpeg",
+      },
+    ],
+    cta: {
+      title: "Secure your industrial premises today",
+      desc: "Join hundreds of industrial and residential users who trust EzRun for their rolling shutter security.",
+      buttonText: "Contact for Bulk Orders",
+    },
+  },
+
 ];
