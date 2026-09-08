@@ -14,6 +14,12 @@ import {
   Watch,
   PlayCircle,
   Layout,
+  Timer,
+  Sprout,
+  Factory,
+  Settings,
+  Layers,
+  CircuitBoard,
 } from "lucide-react";
 
 export const products = [
@@ -317,6 +323,140 @@ export const products = [
     cta: {
       title: "Secure your industrial premises today",
       desc: "Join hundreds of industrial and residential users who trust EzRun for their rolling shutter security.",
+      buttonText: "Contact for Bulk Orders",
+    },
+  },
+  {
+    id: "multi-station-timer",
+    isActive: true,
+    hero: {
+      badgeText: "Smart Irrigation Control",
+      badgeIcon: Timer,
+      titlePrimary: "Multi-Station",
+      titleSecondary: "Timer Controller",
+      descriptionDesktop:
+        "The Ezrun Multi-Station Timer Controller is a reliable and versatile automatic irrigation controller designed for residential, commercial, agricultural, and landscape irrigation systems. With the ability to independently control multiple irrigation stations, it provides flexible scheduling and efficient irrigation management.",
+      descriptionMobile:
+        "Versatile automatic irrigation controller with multi-station scheduling for lawns, farms, and landscapes.",
+      priceAmount: "Contact Us",
+      priceSuffix: "",
+      priceNote: "* Price varies based on station count & configuration",
+      priceBadge: "Bulk Discounts Available",
+      image: "/assets/multi3.png",
+      whatsappMsg:
+        "I am interested in the Ezrun Multi-Station Timer Controller. Please provide more details.",
+      buttons: [
+        { type: "inquiry", text: "Send Inquiry" },
+        {
+          type: "manual",
+          text: "Details",
+          link: null,
+        },
+      ],
+    },
+    sections: [
+      {
+        type: "text_cards",
+        title: "How it Works?",
+        subtitle:
+          "Precision irrigation scheduling and multi-zone control for optimal water management.",
+        items: [
+          {
+            icon: Timer,
+            title: "Automated Scheduling",
+            desc: "Create customized watering schedules for different irrigation zones, ensuring that each area receives the required amount of water at the right time. The controller supports multiple independent programs with flexible start times, run durations, and day-of-week selections.",
+          },
+          {
+            icon: Layers,
+            title: "Multi-Zone Control",
+            desc: "Independently control multiple irrigation stations from a single unit. Each station can be programmed with its own schedule, duration, and frequency — perfect for managing diverse landscapes with varying water requirements across different soil types and plant species.",
+          },
+        ],
+      },
+      {
+        type: "bullets_grid",
+        title: "Applications",
+        items: [
+          {
+            icon: Sprout,
+            title: "Residential & Landscaping",
+            desc: "Ideal for homes, gardens, and commercial landscapes.",
+            bullets: [
+              "Residential Lawn Irrigation",
+              "Garden & Landscape Irrigation",
+              "Villas & Farmhouses",
+              "Parks & Recreation Areas",
+              "Hotel & Resort Landscaping",
+            ],
+          },
+          {
+            icon: Factory,
+            title: "Agricultural & Commercial",
+            desc: "Built for large-scale farming and commercial use.",
+            bullets: [
+              "Farm & Agricultural Irrigation",
+              "Nursery & Greenhouse Irrigation",
+              "Commercial Landscaping",
+              "Sports Turf Irrigation",
+              "Agricultural Water Management",
+            ],
+          },
+          {
+            icon: Settings,
+            title: "Irrigation Systems",
+            desc: "Compatible with all major irrigation system types.",
+            bullets: [
+              "Drip Irrigation Systems",
+              "Automatic Sprinkler Systems",
+              "Multi-Zone Irrigation Systems",
+              "Solenoid Valve Systems",
+              "Water-Efficient Irrigation Projects",
+            ],
+          },
+        ],
+      },
+      {
+        type: "features_grid",
+        title: "Key Features",
+        items: [
+          {
+            icon: Timer,
+            title: "Multi-Station",
+            desc: "Independently control multiple irrigation zones.",
+          },
+          {
+            icon: Calendar,
+            title: "Flexible Scheduling",
+            desc: "Customizable programs with day and time selection.",
+          },
+          {
+            icon: Droplets,
+            title: "Water Efficient",
+            desc: "Reduce water wastage with precise scheduling.",
+          },
+          {
+            icon: CircuitBoard,
+            title: "LCD Display",
+            desc: "16x2 LCD display with 4-button navigation.",
+          },
+          {
+            icon: ShieldCheck,
+            title: "Reliable Build",
+            desc: "DIN rail mountable with industrial-grade durability.",
+          },
+        ],
+      },
+      {
+        type: "overview_split",
+        title: "Product Overview",
+        icon: Layout,
+        leftImage: "/assets/multi_station_timer_1.jpg",
+        rightImage: "/assets/multi_station_timer_2.jpg",
+      },
+    ],
+    cta: {
+      title: "Upgrade your irrigation system today",
+      desc: "Join hundreds of farms, gardens, and commercial landscapes using Ezrun for smart, efficient, and automated irrigation control.",
       buttonText: "Contact for Bulk Orders",
     },
   },
