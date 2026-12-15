@@ -115,7 +115,7 @@ export const products = [
         "Automatic solar panel cleaning system designed to improve your solar efficiency and reduce manual effort. Our state-of-the-art automation ensures your solar panels remain spotlessly clean for maximum generation.",
       descriptionMobile:
         "Automatic solar panel cleaning to maximize efficiency with zero manual effort.",
-      priceAmount: "₹1,699",
+      priceAmount: "₹1,799",
       priceSuffix: "/ unit",
       priceNote: "* Price negotiable for bulk orders",
       priceBadge: "Bulk Discounts Available",
